@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduPredict Pro - Smart College Counsellor</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-container fade-in">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div class="logo-text">
+          EduPredict Pro<br />
+          <span>Smart College Counsellor</span>
+        </div>
+      </div>
+      <nav class="navbar">
+        <a href="#hero" class="active">Home</a>
+        <a href="#predictor">Predictor</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="btn login" onclick="location.href='login.html'">Login</button>
+        <button class="btn get-started">Get Started</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero-container">
+      <div class="hero-text slide-up">
+        <h1>Your Gateway to the <span>Right College</span></h1>
+        <p>
+          Predict colleges based on exam scores, get personalized counselling, and make informed career decisions with EduPredict Pro.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn start-predicting">Start Predicting</button>
+          <input type="text" class="blank-input" placeholder="🤖 AI Chatbot" />
+        </div>
+        <div class="hero-info">
+          <span>100% Free</span>
+          <span>Instant Results</span>
+          <span>Expert Guidance</span>
+        </div>
+      </div>
+      <div class="hero-img zoom-in">
+        <img src="I.jpeg" alt="Hero Illustration" />
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats fade-in">
+    <div class="container stats-container">
+      <div class="stat slide-up">
+        <h2>10,000+</h2>
+        <p>Students Helped</p>
+      </div>
+      <div class="stat slide-up">
+        <h2>500+</h2>
+        <p>Colleges Covered</p>
+      </div>
+      <div class="stat slide-up">
+        <h2>95%</h2>
+        <p>Prediction Accuracy</p>
+      </div>
+      <div class="stat slide-up">
+        <h2>24/7</h2>
+        <p>AI Support</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREDICTOR -->
+  <section class="predictor fade-in" id="predictor">
+    <div class="container">
+      <h2>Predict Your <span>Dream College</span></h2>
+      <p>Enter your exam details and discover which colleges you can get admission to</p>
+      <div class="predictor-box slide-up">
+        <h3>College Predictor</h3>
+        <form id="predictForm">
+          <label>Exam Type *</label>
+          <select required>
+            <option value="">Select your exam</option>
+            <option>JEE Main</option>
+            <option>NEET</option>
+            <option>MHT-CET</option>
+          </select>
+
+          <label>Score/Percentile *</label>
+          <input type="text" placeholder="Enter your score (e.g., 85.6)" required />
+
+          <label>Category *</label>
+          <select required>
+            <option value="">Select your category</option>
+            <option>General</option>
+            <option>OBC</option>
+            <option>SC/ST</option>
+          </select>
+
+          <label>Home State *</label>
+          <select required>
+            <option value="">Select your state</option>
+            <option>Maharashtra</option>
+            <option>Karnataka</option>
+            <option>Delhi</option>
+          </select>
+
+          <button type="submit" class="btn predict">Predict My Colleges</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES / ABOUT -->
+  <section class="features fade-in" id="about">
+    <div class="container">
+      <h2>Why Choose <span>EduPredict Pro?</span></h2>
+      <p>Comprehensive features designed to guide you through your college admission journey</p>
+      <div class="feature-grid">
+        <div class="feature-card hover-up">
+          <div class="icon">🎯</div>
+          <h4>Accurate Predictions</h4>
+          <p>Get precise college predictions based on latest cutoff trends and admission data from top engineering and medical colleges.</p>
+        </div>
+        <div class="feature-card hover-up">
+          <div class="icon">🤖</div>
+          <h4>AI Counsellor</h4>
+          <p>Chat with our intelligent counsellor for personalized guidance on college selection, career paths, and academic planning.</p>
+        </div>
+        <div class="feature-card hover-up">
+          <div class="icon">📊</div>
+          <h4>Real-time Data</h4>
+          <p>Access up-to-date cutoff information, placement statistics, and admission trends for informed decision making.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact fade-in" id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Have questions? Reach out to us and our team will assist you.</p>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn get-started">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer fade-in">
+    <div class="container footer-container">
+      <div class="footer-section">
+        <h3>EduPredict Pro</h3>
+        <p>Your smart college counsellor to predict and guide your academic journey with AI-powered insights.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#predictor">Predictor</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#">🌐</a>
+          <a href="#">🐦</a>
+          <a href="#">📘</a>
+          <a href="#">📸</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Subscribe</h4>
+        <input type="email" placeholder="Enter your email" />
+        <button class="btn get-started">Subscribe</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 EduPredict Pro. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
